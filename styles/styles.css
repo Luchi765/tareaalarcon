@@ -1,0 +1,45 @@
+.rojo { color: red; }
+.verde { color: green; }
+.azul { color: blue; }
+
+.pequeño { font-size: 12px; }
+.mediano { font-size: 18px; }
+.grande { font-size: 26px; }
+
+.fondo-amarillo { background-color: yellow; }
+.fondo-celeste { background-color: lightblue; }
+
+.resaltar {
+  color: white;
+  background-color: darkred;
+  padding: 5px;
+}
+
+.activa {
+  border: 2px solid green;
+  padding: 5px;
+}
+
+.violeta { color: violet; }
+.naranja { color: orange; }
+.turquesa { color: turquoise; }
+
+.tamaño-pequeño { font-size: 14px; }
+.tamaño-medio { font-size: 22px; }
+.tamaño-grande { font-size: 32px; }
+
+.cuadro {
+  border: 1px solid black;
+  width: 200px;
+  height: 100px;
+  margin: 10px 0;
+}
+
+.movible {
+  width: 100px;
+  height: 100px;
+  background: tomato;
+  position: relative;
+  margin-left: 0;
+  transition: margin-left 0.3s;
+}
